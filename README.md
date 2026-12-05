@@ -10,8 +10,12 @@
     </a>
 </div>
 
+<div align="center">
+  <img src="https://count.getloli.com/@RanggaCasper?name=RanggaCasper&theme=moebooru&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Count" />
+</div>
+
 ## 👤 About Me
-- 🔭 I’m currently studying at **Bali State Polytechnic**
+- 🎓 I’m a graduate of **Bali State Polytechnic**
 - 💻 I'm a **Fullstack Developer** who loves building **modern**, **scalable**, and **secure** web applications.  
 - 🧠 I enjoy working on both **front-end** and **back-end**, crafting seamless user experiences and efficient server logic.  
 - 🌱 Currently exploring advanced **Golang**, **Spring Boot**, and **Laravel** ecosystems to build powerful cross-platform solutions.  
@@ -97,6 +101,7 @@
       alt="Streak"
       height="100%"
       width="495"
+    />
   </a>
 </p>
 
