@@ -1,8 +1,7 @@
 <table>
   <tr>
     <td width="42%" align="center">
-      <img src="https://raw.githubusercontent.com/RanggaCasper/RanggaCasper/refs/heads/main/assets/images/illust_131223682_20251105_070050.jpg" width="100%"/>
-      <img src="https://count.getloli.com/@RanggaCasper?name=RanggaCasper&theme=moebooru&padding=7&offset=0&align=top&scale=0.7&pixelated=1&darkmode=auto" alt="Visitor Count" />
+      <img src="https://count.getloli.com/@RanggaCasper?name=RanggaCasper&theme=moebooru&padding=7&offset=0&align=top&pixelated=1&darkmode=auto" alt="Visitor Count" />
     </td>
     <td width="58%" valign="top">
       <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&weight=600&size=18&color=0061B6&vCenter=true&width=420&lines=Hi%2C+I'm+M.+Irfan+Rangganata;A+Passionate+Fullstack+Developer;I+build+modern+Website;Let's+craft+something+amazing+together+%E2%9C%A8" alt="Typing SVG" /></a>
