@@ -34,9 +34,9 @@
 ### ⭐ Top Repositories
 
 <p align="center">
-  <a href="https://github.com/RanggaCasper/MostWanted-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=MostWanted-Android&theme=transparent&hide_border=true" height="120"/></a>
-  <a href="https://github.com/RanggaCasper/Black-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=Black-Android&theme=transparent&hide_border=true" height="120"/></a>
-  <a href="https://github.com/RanggaCasper/ShaolinMonks-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=ShaolinMonks-Android&theme=transparent&hide_border=true" height="120"/></a>
+  <a href="https://github.com/RanggaCasper/MostWanted-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=MostWanted-Android&theme=transparent&hide_border=true&cache_seconds=21600" height="120"/></a>
+  <a href="https://github.com/RanggaCasper/Black-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=Black-Android&theme=transparent&hide_border=true&cache_seconds=21600" height="120"/></a>
+  <a href="https://github.com/RanggaCasper/ShaolinMonks-Android"><img src="https://github-readme-stats-qepp28m2e-rangga-caspers-projects.vercel.app/api/pin/?username=RanggaCasper&repo=ShaolinMonks-Android&theme=transparent&hide_border=true&cache_seconds=21600" height="120"/></a>
 </p>
 
 ### 📊 GitHub Stats
